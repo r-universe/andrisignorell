@@ -20,3 +20,6 @@
 [submodule "pharos"]
 	path = pharos
 	url = https://github.com/andrisignorell/pharos
+[submodule "pons"]
+	path = pons
+	url = https://github.com/andrisignorell/pons
